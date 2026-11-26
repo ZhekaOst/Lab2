@@ -71,7 +71,7 @@ def download_and_extract_trashnet() -> Path:
         else:
             raise RuntimeError(f"Не вдалося завантажити TrashNet з жодного джерела: {last_error}")
 
-    print(f"Розпакування {zip_path.name} у {RAW_DATA_DIR} ...")
+    print(f"Розпакування {zip_path.name} у {RAW_DATA_DIR.relative_to(ROOT_DIR).as_posix()} ...")
     with zipfile.ZipFile(zip_path, "r") as zf:
         for member in zf.infolist():
             name = member.filename
