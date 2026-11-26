@@ -1,0 +1,24 @@
+[project]
+name = "trashnet-cv-project"
+version = "0.1.0"
+description = "Класифікація відходів TrashNet: порівняння трьох моделей комп'ютерного зору різної складності"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.3",
+    "torchvision>=0.18",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "scikit-image>=0.24",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "pillow>=10.3",
+    "requests>=2.32",
+    "joblib>=1.4",
+    "tqdm>=4.66",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+    "nbformat>=5.10",
+    "nbconvert>=7.16",
+]

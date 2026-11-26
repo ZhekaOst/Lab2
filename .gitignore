@@ -1,0 +1,14 @@
+# Віртуальні середовища та кеш Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Сирі зображення датасету (завантажуються автоматично через src.data)
+data/raw/
+
+# Тимчасові файли IDE / ОС
+.DS_Store
+Thumbs.db

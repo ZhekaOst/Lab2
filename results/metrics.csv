@@ -1,0 +1,4 @@
+model_name,complexity_level,test_accuracy,test_macro_f1,test_weighted_f1,val_accuracy,val_macro_f1,train_time_sec,inference_ms_per_image,model_size_mb,num_parameters,f1_cardboard,f1_glass,f1_metal,f1_paper,f1_plastic,f1_trash
+Random Forest (420 ознак),1. Проста (класичне ML),0.7737,0.7641,0.774,0.7968,0.7878,1.16,13.867,4.36,179652,0.8167,0.7162,0.7132,0.8636,0.7568,0.7179
+ScratchCNN (з нуля),2. Середня (Residual CNN з нуля),0.7895,0.7804,0.7868,0.8654,0.8539,881.63,2.774,4.65,1210918,0.8852,0.7436,0.6786,0.8556,0.7692,0.75
+ResNet-18 (Transfer Learning),3. Складна (Fine-Tuned Pretrained CNN),0.9211,0.9165,0.9213,0.9261,0.9177,969.54,25.619,42.72,11179590,0.9573,0.9139,0.9048,0.9274,0.9178,0.878
